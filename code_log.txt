@@ -139,3 +139,15 @@
 2026-03-03 13:09:47 : Query execution started
 2026-03-03 13:09:47 : Query execution completed
 2026-03-03 13:09:47 : ETL Job Completed
+2026-03-03 13:26:39 : ETL Job Started
+2026-03-03 13:26:39 : Extraction started
+2026-03-03 13:26:40 : Extraction completed
+2026-03-03 13:26:40 : Transformation started
+2026-03-03 13:26:40 : Transformation completed
+2026-03-03 13:26:40 : Loading to CSV started
+2026-03-03 13:26:40 : Loading to CSV completed
+2026-03-03 13:26:40 : Loading to database started
+2026-03-03 13:26:40 : Loading to database completed
+2026-03-03 13:26:40 : Query execution started
+2026-03-03 13:26:40 : Query execution completed
+2026-03-03 13:26:40 : ETL Job Completed
